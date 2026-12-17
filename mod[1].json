@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "player.mega-menu",
+  "name": "Mega Menu",
+  "version": "v1.0.0",
+  "developer": "Player",
+  "dependencies": { "geode.node-ids": ">=v1.0.0" }
+}
