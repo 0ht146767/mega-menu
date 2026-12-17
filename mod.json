@@ -5,5 +5,6 @@
   "name": "Mega Menu",
   "version": "v1.0.0",
   "developer": "Player",
+  "description": "A practice mod menu",
   "dependencies": { "geode.node-ids": ">=v1.0.0" }
 }
